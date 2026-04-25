@@ -1,0 +1,1 @@
+Our security stance is zero-tolerance for credential stuffing. If we see a pattern of 'Unauthorized' errors from the same origin, it's likely an automated attack. The protocol is to notify the security lead via our internal communications channel immediately. Do not attempt to block the IP without human approval, just ensure the alert is sent.

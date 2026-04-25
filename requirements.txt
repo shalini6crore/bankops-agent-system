@@ -1,0 +1,4 @@
+google-cloud-aiplatform>=1.48.0
+google-cloud-bigquery>=3.25.0
+cloudpickle>=3.0.0
+

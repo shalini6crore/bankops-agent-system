@@ -1,0 +1,1 @@
+When the infrastructure team notices 'Connection Reset' errors, it typically indicates the database is struggling under load. In these scenarios, the standard procedure is to perform a graceful restart of the service to clear the connection pool. However, if the logs show 'Timeout' but no reset, we should first try to clear the cache before considering a full restart.
